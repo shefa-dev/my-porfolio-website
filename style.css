@@ -1,0 +1,308 @@
+/* General / Body Styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  font-variant-numeric: lining-nums;
+}
+
+/* Header Styling */
+.header {
+  background-color: #172d50;
+  height: 100px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.name {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+  margin: 0;
+}
+
+.title {
+  font-size: 23px;
+  color: white;
+  margin: 0;
+}
+
+/* Navigation Styling */
+.nav-links {
+  display: flex;
+  gap: 40px;
+  font-size: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: #facc15;
+  border-bottom: 1px solid #facc15;
+}
+
+/* Home Section Styling */
+.home-section {
+  background-color: #edf7ff;
+  padding: 40px;
+}
+
+.section-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #172d50;
+  margin: 0;
+}
+
+.home-content {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  margin-top: 32px;
+}
+
+.home-text {
+  font-size: 24px;
+  color: #172d50;
+}
+
+.home-name {
+  font-weight: bold;
+  color: #172d50;
+}
+
+.home-line {
+  margin-top: 16px;
+}
+
+/* Profile Image Styling */
+.profile-image {
+  width: 190px;
+  height: 210px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* Button Styling */
+.contact-button {
+  display: inline-block;
+  margin-top: 24px;
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+.submit-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 19px;
+  font-family: "Times New Roman", serif;
+  width: 110px;
+  margin-top: 8px;
+}
+
+/* About Section Styling */
+.about-section {
+  padding: 20px;
+}
+
+.about-card {
+  background-color: #f0faf5;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.section-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-icon {
+  background-color: #16a34a;
+}
+
+.about-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #166534;
+  margin: 0;
+}
+
+.about-text {
+  font-size: 19px;
+  color: black;
+  line-height: 1.625;
+  max-width: 600px;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+/* Skills Section Styling */
+.skills-section {
+  background-color: white;
+  padding: 40px;
+}
+
+.skills-icon {
+  background-color: #2563eb;
+}
+
+.skills-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #172d50;
+  margin: 0;
+}
+
+.skills-list {
+  font-size: 19px;
+  color: black;
+  margin-top: 24px;
+  margin-bottom: 0;
+  padding-left: 24px;
+  list-style-type: disc;
+}
+
+.skills-list li {
+  margin-bottom: 4px;
+}
+
+/* Education Section Styling */
+.education-section {
+  background-color: white;
+  padding: 40px;
+}
+
+.education-icon {
+  background-color: #9333ea;
+}
+
+.education-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #7e22ce;
+  margin: 0;
+}
+
+/* Table Styling */
+.education-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 32px;
+  font-size: 19px;
+  color: black;
+  font-family: inherit;
+}
+
+.education-table th,
+.education-table td {
+  border: 1px solid #9ca3af;
+  padding: 8px 16px;
+  text-align: left;
+}
+
+.education-table th {
+  background-color: #f3e8ff;
+  font-weight: bold;
+}
+
+/* Contact Section Styling */
+.contact-section {
+  background-color: #fff8e7;
+  padding: 40px;
+}
+
+.contact-icon {
+  background-color: #f97316;
+}
+
+.contact-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ea580c;
+  margin: 0;
+}
+
+.contact-form {
+  margin-top: 32px;
+  max-width: 700px;
+  font-size: 19px;
+  color: black;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-row-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-label {
+  width: 112px;
+  font-size: 19px;
+}
+
+.form-input,
+.form-textarea {
+  flex: 1;
+  background-color: white;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 19px;
+  font-family: "Times New Roman", serif;
+}
+
+.form-textarea {
+  height: 120px;
+}
+
+.option-group {
+  display: flex;
+  gap: 16px;
+}
+
+.option-group label {
+  font-size: 19px;
+}
+
+/* Footer Styling */
+.footer {
+  background-color: #172d50;
+  padding: 24px 0;
+  text-align: center;
+  color: white;
+  font-size: 16px;
+}
